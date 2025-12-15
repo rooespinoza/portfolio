@@ -1,0 +1,26 @@
+@import "./../../styles/variables.scss";
+
+.button{
+    background-color: rgba($primaryColor,0.8);
+    border: 2px solid $primaryColor;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    padding: 24px 40px;
+    border-radius: 50px;
+    transition: all 0.4s ease;
+    font-family: inherit;
+
+    &:hover{
+        // background-color: rgba($primaryColor,0.8);
+        font-size: 1.6rem;
+        transform: translate(0, -10px);
+    }
+}
+
+.container{
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,56 @@
+@import "./../styles/variables.scss";
+
+.page{
+    padding: 120px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 100vh;
+}
+.textContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    max-width: 760px;
+}
+
+.text{
+     font-weight: 300;
+        font-size: 1.5rem !important;
+}
+
+.titleContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    
+}
+.title{
+    font-size: 5rem;
+}
+.subtitle{
+    font-size: 2.5rem;
+    font-weight: 200;
+    span{
+        color: $tertiaryColor;
+        font-weight: 500;
+    }
+}
+
+.animaciones{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+
+    .posicion1{
+          height: 750px;
+         overflow: hidden;
+    }
+    .posicion2{
+         height: 750px;
+         overflow: hidden;
+    }
+}
+

@@ -1,0 +1,28 @@
+@import "./../../styles/variables.scss";
+
+.innerCursorRef {
+position: fixed;
+  width: 30px;
+  height: 30px;
+  transform: translate(-50%, -50%) scale(1);
+  border-radius: 50%;
+  border: 1px solid #FF3D81;
+  pointer-events: none;
+  will-change: transform;
+
+}
+
+.dot {
+    position: fixed;
+    background-color: #FF3D81;
+    height: 10px;
+    width: 10px;
+    border-radius: 100%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+// .innerCursorRef[data-type="pointer"] {
+//     transform: translate(-50%, -50%) scale(2.5);    
+//     background-color: rgba(#FF3D81, 0.2);
+// }
