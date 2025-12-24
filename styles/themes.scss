@@ -1,0 +1,19 @@
+@use './variables.scss' as *;
+
+:root[data-theme='light'] {
+  --color-bg: $bg-light-02;
+  --color-text: $txt-light-01;
+
+  --color-primary:$color-primary-default;
+  --color-secondary: $color-secondary-default;
+  --color-accent: $color-tertiary-default;
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #0f0f0f;
+  --color-text: #ffffff;
+
+  --primaryColor: $color-primary-default;
+  --color-secondary: $color-secondary-default;
+  --color-accent: $color-tertiary-default;
+}

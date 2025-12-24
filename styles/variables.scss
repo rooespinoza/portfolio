@@ -1,5 +1,3 @@
-$primaryColor: #4E71FF;
-$secondaryColor: #6C4CCB;
-$tertiaryColor: #FF3D81;
-
-$textColor: #121A26;
+@forward './tokens/colors.scss';
+@forward './tokens/primitive-font.scss';
+@forward './tokens/spacing.scss';

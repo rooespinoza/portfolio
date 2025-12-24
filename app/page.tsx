@@ -4,10 +4,11 @@ import styles from "./page.module.scss";
 import { AnimacionLottie1 } from "@portfolio/components/AnimacionLottie1";
 import { useLayoutEffect, useRef } from "react";
 import { Button } from '@portfolio/components/Button/button';
+import { useTheme } from '@portfolio/hooks/useTheme';
 
 export default function Home() {
   const elContenedor = useRef(null);
-
+const { theme, toggleTheme } = useTheme()
   useLayoutEffect(() => {
         let ctx = gsap.context(() => {            
             // 1. ANIMACIÓN DE ENTRADA PARA EL TÍTULO PRINCIPAL (mi-texto)
@@ -56,6 +57,9 @@ export default function Home() {
           <h1 className={`${styles.title} mi-texto`} >
             Hola, soy Ro!
           </h1>
+            <button onClick={toggleTheme} data-cursor="pointer">
+      Tema actual: {theme}
+    </button>
           <h2 className={styles.subtitle}>UX/UI Designer <span>&</span> Developer</h2>
         </div>
         <p className={styles.text}>

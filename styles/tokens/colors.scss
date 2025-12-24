@@ -1,0 +1,43 @@
+@forward './primitive-colors.scss';
+@use './primitive-colors.scss' as *;
+
+$color-primary-lighter: $primary-100;
+$color-primary-ligh: $primary-300;
+$color-primary-default: $primary-500;
+$color-primary-dark: $primary-600;
+$color-primary-darker: $primary-900;
+
+
+$color-secondary-lighter: $secondary-100;
+$color-secondary-ligh: $secondary-300;
+$color-secondary-default: $secondary-500;
+$color-secondary-dark: $secondary-700;
+$color-secondary-darker: $secondary-900;
+
+
+$color-tertiary-lighter: $tertiary-100;
+$color-tertiary-ligh: $tertiary-300;
+$color-tertiary-default: $tertiary-500;
+$color-tertiary-dark: $tertiary-600;
+$color-tertiary-darker: $tertiary-800;
+
+
+$color-neutral-white: $neutral-0;
+$color-neutral-lighter: $neutral-100;
+$color-neutral-ligh: $neutral-300;
+$color-neutral-default: $neutral-400;
+$color-neutral-dark: $neutral-600;
+$color-neutral-darker: $neutral-800;
+$color-neutral-black: $neutral-1000;
+
+
+$bg-light-01: $color-neutral-white;
+$bg-light-02: #FBFBFB;
+$bg-dark-01: $color-neutral-black;
+$bg-dark-02: #0A0A0A;
+
+$txt-light-default: $color-neutral-black;
+$txt-light-light:  $color-neutral-dark;
+$txt-dark-default: $color-neutral-white;
+$txt-dark-light:  $color-neutral-lighter;
+

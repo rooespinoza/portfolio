@@ -1,46 +1,65 @@
-@import "./variables.scss";
+@import './themes.scss';
 
-:root {
-  --background: $tertiaryColor;
-  --foreground: $textColor;
+/* ------------------------------
+   Reset & base
+------------------------------ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-body, a, button, div {
-  cursor: none; /* ocultas el cursor nativo */
-}
 html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
 }
 
-body {
-  color: $textColor;
-  background: var(--background);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+* {
+  margin: 0;
+  padding: 0;
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+/* ------------------------------
+   Typography & body
+------------------------------ */
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: inherit;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  cursor: none;  //CustomCursor
 }
+
+/* ------------------------------
+   Elements
+------------------------------ */
 
 a {
   color: inherit;
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+button {
+  font-family: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
 }
 
+/* ------------------------------
+   Accessibility & UX
+------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

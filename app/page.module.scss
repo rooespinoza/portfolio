@@ -1,4 +1,4 @@
-@import "./../styles/variables.scss";
+@use '../styles/variables' as *;
 
 .page{
     padding: 120px;
@@ -34,7 +34,7 @@
     font-size: 2.5rem;
     font-weight: 200;
     span{
-        color: $tertiaryColor;
+        color: $color-tertiary-default;
         font-weight: 500;
     }
 }

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque } from "next/font/google";
-import "./../styles/globals.scss";
+import '@portfolio/styles/globals.scss';
 import CustomCursor from "@portfolio/components/CustomCursor/CustomCursor";
+import { ThemeProvider } from "@portfolio/context/theme/ThemeProvider";
 
-const geistSans = Bricolage_Grotesque({
+const bricolageFont = Bricolage_Grotesque({
   variable: "--font-bricolage-grotesque",
   subsets: ["latin"],
 });
@@ -20,11 +21,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
+    <ThemeProvider>
     <html lang="en">
-      <body className={`${geistSans.className}`}>
+      <body className={`${bricolageFont.className}`}>
         <CustomCursor />
         {children}
       </body>
     </html>
+    </ThemeProvider>
   );
 }
